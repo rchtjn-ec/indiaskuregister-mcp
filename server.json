@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.indiaskuregister/mcp",
+  "title": "India SKU Register",
+  "description": "Indian products, SKUs, suppliers, GSTIN checks and brand dealers.",
+  "version": "0.2.0",
+  "websiteUrl": "https://indiaskuregister.com/api",
+  "repository": {
+    "url": "https://github.com/rchtjn-ec/indiaskuregister-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://indiaskuregister.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://indiaskuregister.com/icon-512.png",
+      "mimeType": "image/png"
+    }
+  ]
+}

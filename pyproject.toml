@@ -1,0 +1,14 @@
+[project]
+name = "indiaskuregister-mcp"
+version = "0.2.0"
+description = "Indian products, SKUs, suppliers, GSTIN checks and brand dealers."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://indiaskuregister.com/api"
+MCP = "https://indiaskuregister.com/mcp"
+
+[project.scripts]
+indiaskuregister-mcp = "indiaskuregister_mcp:main"

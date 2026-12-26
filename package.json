@@ -1,0 +1,16 @@
+{
+  "name": "@rchtjn-ec/indiaskuregister-mcp",
+  "version": "0.2.0",
+  "description": "Indian products, SKUs, suppliers, GSTIN checks and brand dealers.",
+  "type": "module",
+  "bin": {
+    "indiaskuregister-mcp": "./bin.js"
+  },
+  "files": ["bin.js", "README.md", "server.json", ".mcp.json"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rchtjn-ec/indiaskuregister-mcp.git"
+  },
+  "homepage": "https://indiaskuregister.com/api"
+}
