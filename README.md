@@ -30,7 +30,7 @@ claude mcp add --transport http indiaskuregister https://indiaskuregister.com/mc
 
 ## What it does
 
-MCP to find Indian manufacturers, dealers and SKUs: 2.01 crore suppliers, 1.34 crore products. Verify GSTIN, HSN and part numbers. v0.2.0.
+MCP to find Indian manufacturers, dealers and SKUs: 2.03 crore suppliers, 1.49 crore products. Verify GSTIN, HSN and part numbers. v0.2.0.
 
 This repository is a listing and starter wrapper. The server itself runs at the URL above.
 
